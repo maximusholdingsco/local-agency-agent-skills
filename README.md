@@ -4,7 +4,7 @@ Free agent skills (SKILL.md) for web designers and agencies that serve local ser
 
 ## What's here
 
-- **prelaunch-site-review**: reviews a local service website before it goes live. Scores six layers out of 100 (buyer, human mark, search, design, usability, trust) and returns Cleared, Cleared with should-fixes, or Blocked, with must-fixes and blind spots. [Option b: "This repo has a sample. Get the full skill free at maxplaybooks.com/free."]
+- **prelaunch-site-review**: reviews a local service website before it goes live. Scores six layers out of 100 (buyer, human mark, search, design, usability, trust) and returns Cleared, Cleared with should-fixes, or Blocked, with must-fixes and blind spots. This repo has a sample. Get the full skill free at maxplaybooks.com/free.
 
 ## Install
 
